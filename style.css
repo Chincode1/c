@@ -1,0 +1,48 @@
+@keyframes lbob{50%{transform:translateY(-6px)}}@keyframes llf{to{opacity:0}}@keyframes lrise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes lfall{to{transform:translate(var(--dx),110vh) rotate(600deg)}}
+#lv{position:fixed;inset:0;z-index:100000;background:var(--lbg,#fff);color:#1d1d1d;font-family:var(--lf,'Mali'),'Noto Sans Thai',sans-serif;overflow:hidden}
+#lv .sn{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:13vh}
+#lv .env{position:relative;width:min(80vw,340px,38vh);aspect-ratio:440/305;cursor:pointer;animation:lbob 4.5s ease-in-out infinite}
+#lv .env.open{animation:none;cursor:default}
+#lv .ly{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#lv .slot{position:absolute;inset:0;z-index:2;clip-path:inset(-500% -30% 3% -30%)}
+#lv .lt{position:absolute;left:11.5%;width:77%;top:8%;aspect-ratio:370/595;transition:transform 1.05s cubic-bezier(.3,1.2,.5,1)}
+#lv .lt svg{width:100%;height:100%;display:block;overflow:visible}
+#lv .open .lt{transform:translateY(-92%)}
+#lv .fr{z-index:3;transition:transform 1.1s .2s ease-in,opacity .9s .3s}
+#lv .fl{z-index:4;transform-origin:50% 4.9%;transition:transform .9s .1s cubic-bezier(.4,0,.2,1),z-index 0s .45s,opacity .6s}
+#lv .open .fl{transform:perspective(900px) rotateX(180deg);z-index:1}
+#lv .sl{z-index:5}
+#lv .sl g{transform-box:fill-box;transform-origin:center;transition:transform .45s,opacity .4s}
+#lv .open .sl g{transform:scale(.2) rotate(70deg);opacity:0}
+#lv .away .fr{transform:translateY(60vh) rotate(4deg);opacity:0}
+#lv .away .fl{opacity:0}
+#lv .ef{fill:color-mix(in srgb,var(--pink) 8%,#fff)}
+#lv .sf{fill:color-mix(in srgb,var(--pink) 50%,#fff)}
+#lv .pk{stroke:var(--pink)}
+#lv .hn{position:absolute;left:50%;bottom:-60px;width:180px;margin-left:-90px;text-align:center;font:17px 'Sriracha',cursive;transform:rotate(-3deg);transition:opacity .4s}
+#lv .open .hn{opacity:0}
+#lv .rd{position:absolute;inset:0;display:none;place-items:center;pointer-events:none}
+#lv .rd.on{display:grid;pointer-events:auto}
+#lv .sh{position:relative;width:min(88vw,430px)}
+#lv .sh>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#lv .lc{position:relative;max-height:84vh;overflow:auto;padding:38px 34px 30px 36px}
+#lv .show .ln{animation:llf .7s .7s forwards}
+#lv .lr{opacity:0}
+#lv .show .lr{animation:lrise .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.28s + 1.1s)}
+#lv .ldt{font-size:12px;opacity:.6;text-align:right;min-height:20px}
+#lv .lc h1{font:400 34px/1.15 'Sriracha',cursive;margin:2px 0 8px;white-space:pre-wrap}
+#lv .lc p{font-size:16px;line-height:28px;margin:0 0 24px;white-space:pre-wrap}
+#lv mark{background:linear-gradient(transparent 20%,var(--hl) 20% 90%,transparent 90%);color:inherit;padding:0 3px;margin:0 -3px;transform:skew(-4deg);display:inline-block}
+#lv .po{position:relative;width:80%;margin:6px 0 30px 8%;padding:9px 9px 6px;background:#fff;transform:rotate(2.4deg);box-shadow:0 0 0 2px #1d1d1d,3px 5px 0 rgba(0,0,0,.15)}
+#lv .po::before{content:"";position:absolute;top:-12px;left:50%;width:72px;height:22px;margin-left:-30px;background:var(--pink);opacity:.5;transform:rotate(-4deg)}
+#lv .po img{display:block;width:100%;max-height:300px;object-fit:cover}
+#lv .sg{font:22px/28px 'Sriracha',cursive;white-space:pre-wrap}
+#lv .ag{display:block;margin:20px 0 0 auto;border:0;background:none;color:inherit;font:inherit;font-size:13px;text-decoration:underline wavy var(--pink);cursor:pointer}
+#lv .pl{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 1.2s}
+#lv .pl.go{opacity:1}
+#lv .pl span{position:absolute;top:-30px;height:12px;border-radius:80% 20% 75% 25%;background:linear-gradient(135deg,color-mix(in srgb,var(--pink) 30%,#fff),var(--pink));opacity:.85;animation:lfall linear infinite}
+#lv .bm{position:absolute;inset:0;z-index:10;background:#efe6d2;cursor:pointer;transition:opacity 1.6s,filter 1.6s,transform 1.6s}
+#lv .bm.out{opacity:0;filter:blur(10px);transform:scale(1.08);pointer-events:none}
+#lv .bm canvas{width:100%;height:100%;display:block}
+#lv .lx{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;z-index:20}
+#lv .ft{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);text-align:center;font-size:12px;opacity:.55;color:inherit;text-decoration:none;z-index:3}
